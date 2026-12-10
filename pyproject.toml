@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faultline"
+version = "0.1.0"
+description = "Trace a failing Go test to the change that broke it, through a code graph in Relate."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["relate-db>=1.6"]
+
+[project.scripts]
+faultline = "faultline.cli:main"
+
+[tool.setuptools]
+packages = ["faultline"]
+
+[tool.setuptools.package-data]
+faultline = ["gograph/*.go", "gograph/go.mod"]
