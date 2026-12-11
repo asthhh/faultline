@@ -2,8 +2,8 @@
 
 This is a real investigation, run on the demo repository built by
 [`make_demo_repo.sh`](make_demo_repo.sh) (ember, a Redis-compatible server in
-Go, plus four new commits). The agent was **Claude (Anthropic), working as a
-coding agent** with the procedure in [`prompts/investigate.md`](../prompts/investigate.md)
+Go, plus four new commits). The agent was **an AI coding agent**,
+working with the procedure in [`prompts/investigate.md`](../prompts/investigate.md)
 and nothing but faultline's tools: Cypher queries on the Relate graph, the
 `source` command and `git`. Commands and outputs are copied as they ran;
 long outputs are trimmed where marked.

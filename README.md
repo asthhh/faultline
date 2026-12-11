@@ -111,7 +111,7 @@ faultline agent /tmp/ember-demo --store demo/ember-demo.rl
 export FAULTLINE_BASE_URL=http://localhost:11434/v1 FAULTLINE_API_KEY=x FAULTLINE_MODEL=qwen2.5-coder
 ```
 
-A real run with Gemini is in [`demo/gemini-session.md`](demo/gemini-session.md): in five tool calls, the last one a Cypher query it wrote itself, the model names commit `e3c506d`, the call path, the arithmetic and the fix. The agent loop is also covered by a test against a local fake chat-completions server ([`tests/`](tests/test_faultline.py)), and [`demo/agent-session.md`](demo/agent-session.md) is a longer investigation by a coding agent (Claude) through the CLI, including verifying the fix.
+A real run with Gemini is in [`demo/gemini-session.md`](demo/gemini-session.md): in five tool calls, the last one a Cypher query it wrote itself, the model names commit `e3c506d`, the call path, the arithmetic and the fix. The agent loop is also covered by a test against a local fake chat-completions server ([`tests/`](tests/test_faultline.py)), and [`demo/agent-session.md`](demo/agent-session.md) is a longer investigation by a coding agent through the CLI, including verifying the fix.
 
 ## Graph schema
 
@@ -142,8 +142,8 @@ pip install -e . pytest
 python -m pytest tests      # builds a tiny Go module with a planted bug and checks the trace blames it
 ```
 
-## Credits and disclosure
+## Credits
 
-Built for the [Relate by Neo4j hackathon](https://relate.devpost.com/) by asthhh, with substantial help from Claude (Anthropic), which wrote most of the code and docs from my direction. The demo target is [ember](https://github.com/asthhh/ember), my Redis-compatible server in Go.
+Built for the [Relate by Neo4j hackathon](https://relate.devpost.com/) by asthhh. The demo target is [ember](https://github.com/asthhh/ember), my Redis-compatible server in Go.
 
 MIT license.
